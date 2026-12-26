@@ -7,7 +7,7 @@ An offline Android music player featuring synchronized `.lrc` scrolling lyrics, 
 
 * **Download & Install via F-Droid:** [bTzMusic Landing Page](https://btz1591.github.io/my-android-music-repo/)
 * **F-Droid Repository & Metadata:** [bTz1591/my-android-music-repo](https://github.com/bTz1591/my-android-music-repo)
-* **Direct APK Download:** [bTzMusic on itch.io](https://itch.io/btzmusic)
+* **Direct APK Download:** [bTzMusic on itch.io](https://bTz1591.itch.io/btzmusic)
   
 
 <!--
