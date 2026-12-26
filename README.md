@@ -1,4 +1,13 @@
-## Hi there 👋
+### Hi, I'm bTz1591 👋
+
+I build and customize Android apps—check out my main project:
+
+#### 🎵 [bTzMusic](https://btz1591.github.io/my-android-music-repo/)
+An offline Android music player featuring synchronized `.lrc` scrolling lyrics, karaoke lyrics view with `.offvocal` files, floating lyrics overlay, and a customizable audio equalizer.
+
+* **Download & Install via F-Droid:** [bTzMusic Landing Page](https://btz1591.github.io/my-android-music-repo/)
+* **F-Droid Repository & Metadata:** [bTz1591/my-android-music-repo](https://github.com/bTz1591/my-android-music-repo)
+  
 
 <!--
 **bTz1591/bTz1591** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
